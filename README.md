@@ -2,7 +2,7 @@
 
 **2nd-year M.S. Student @ University of Chinese Academy of Sciences (UCAS)** | **B.S. in Computer Science @ Nanjing University (NJU)**
 
-29 merged upstream PRs across LLM inference and cloud-native systems — including **20k+ LOC / [24 merged PRs](https://github.com/kvcache-ai/Mooncake/pulls?q=is%3Apr+author%3ALin-z-w+is%3Amerged)** in **[Mooncake](https://github.com/kvcache-ai/Mooncake)**, with end-to-end multi-tenant KV cache integration landed in **[vLLM](https://github.com/vllm-project/vllm/pull/48069)** and **[SGLang](https://github.com/sgl-project/sglang/pull/30256)**.
+**26 merged upstream PRs** across LLM inference infrastructure — including **20k+ LOC / [24 merged PRs](https://github.com/kvcache-ai/Mooncake/pulls?q=is%3Apr+author%3ALin-z-w+is%3Amerged)** in **[Mooncake](https://github.com/kvcache-ai/Mooncake)**, with end-to-end multi-tenant KV cache integration landed in **[vLLM](https://github.com/vllm-project/vllm/pull/48069)** and **[SGLang](https://github.com/sgl-project/sglang/pull/30256)**.
 
 🔭 **Current Focus**
 - **LLM Inference Infrastructure & Distributed KV Cache**: multi-tenant isolation, dynamic quota control planes, lock-free accounting, and prefix-cache resilience.
@@ -17,8 +17,6 @@
 | **[Mooncake](https://github.com/kvcache-ai/Mooncake)** | **24** *(20k+ LOC)* | Multi-tenant KV cache isolation, dynamic/strict quota control plane, lock-free accounting, soft-pin lifecycle, segment mount/unmount APIs, RDMA & HA reliability | [#3162](https://github.com/kvcache-ai/Mooncake/pull/3162) Lock-free tenant quota charge/release<br>[#2612](https://github.com/kvcache-ai/Mooncake/pull/2612) Strict multi-tenant quota admission<br>[#2549](https://github.com/kvcache-ai/Mooncake/pull/2549) Dynamic tenant quota admin, eviction, metrics & snapshots<br>[#2909](https://github.com/kvcache-ai/Mooncake/pull/2909) Fixed soft-pin lifecycle<br>[#2065](https://github.com/kvcache-ai/Mooncake/pull/2065) Graceful segment unmount APIs |
 | **[vLLM](https://github.com/vllm-project/vllm)** | **1** | End-to-end multi-tenant KV connector integration | [#48069](https://github.com/vllm-project/vllm/pull/48069) Add tenant ID support to `MooncakeStoreConnector` |
 | **[SGLang](https://github.com/sgl-project/sglang)** | **1** | End-to-end multi-tenant KV cache serving integration | [#30256](https://github.com/sgl-project/sglang/pull/30256) Add Mooncake tenant ID support |
-| **[kvcache-blog](https://github.com/kvcache-ai/kvcache-blog)** | **2** | KV cache blog & calculator improvements | [#25](https://github.com/kvcache-ai/kvcache-blog/pull/25), [#17](https://github.com/kvcache-ai/kvcache-blog/pull/17) |
-| **[Fluid](https://github.com/fluid-cloudnative/fluid)** | **1** | Cloud-native data orchestration (CNCF) | [#3866](https://github.com/fluid-cloudnative/fluid/pull/3866) |
 
 <details>
 <summary>All 24 merged Mooncake PRs</summary>
