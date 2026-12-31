@@ -1,7 +1,3 @@
-<div align="right">
-  <a href="#中文简介">中文</a>
-</div>
-
 # Hi, I'm Zhiwei Lin 👋
 
 **2nd-year M.S. Student @ University of Chinese Academy of Sciences (UCAS)** | **B.S. in Computer Science @ Nanjing University (NJU)**
@@ -67,20 +63,3 @@
 `C++` · `C` · `Python` · Distributed KV Cache · LLM Serving (`Mooncake`, `vLLM`, `SGLang`) · Networked Systems / RDMA
 
 🤝 Open to connecting with researchers and engineers working on LLM inference infrastructure, distributed systems, and networking.
-
----
-
-<div align="right">
-  <a href="#hi-im-zhiwei-lin-">English</a>
-</div>
-
-## 中文简介
-
-你好，我是 **Zhiwei Lin** 👋，本科毕业于**南京大学计算机系**，现为**中国科学院大学研二硕士生**。
-
-目前主要关注 **LLM 推理基础设施与分布式 KV Cache 系统**（多租户隔离、动态配额控制面、无锁记账、前缀缓存容错）以及**网络系统**（低轨卫星网络拥塞控制、数据中心网络）。
-
-- **开源贡献**：累计 **29 个上游 Merged PR**，在 **[kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake/pulls?q=is%3Apr+author%3ALin-z-w+is%3Amerged)** 贡献 **2w+ 行代码 / 24 个 Merged PR**（主导落地多租户隔离、动态与严格配额控制面、无锁配额记账、Soft Pin 生命周期及 Segment 挂载/卸载 API），并将 Mooncake 多租户支持同步合入 **[vLLM (#48069)](https://github.com/vllm-project/vllm/pull/48069)** 与 **[SGLang (#30256)](https://github.com/sgl-project/sglang/pull/30256)**。
-- **科研项目**：**[LIFE](https://github.com/Lin-z-w/LIFE)**（C · Apache-2.0），面向低轨卫星网络模糊信号的拥塞控制实现。
-
-欢迎对 LLM 推理系统、分布式缓存与底层网络感兴趣的同行交流合作！
