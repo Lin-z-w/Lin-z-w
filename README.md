@@ -2,11 +2,11 @@
 
 **2nd-year M.S. Student @ University of Chinese Academy of Sciences (UCAS)** | **B.S. in Computer Science @ Nanjing University (NJU)**
 
-**26 merged upstream PRs** across LLM inference infrastructure — including **20k+ LOC / [24 merged PRs](https://github.com/kvcache-ai/Mooncake/pulls?q=is%3Apr+author%3ALin-z-w+is%3Amerged)** in **[Mooncake](https://github.com/kvcache-ai/Mooncake)**, with end-to-end multi-tenant KV cache integration landed in **[vLLM](https://github.com/vllm-project/vllm/pull/48069)** and **[SGLang](https://github.com/sgl-project/sglang/pull/30256)**.
+Open-source contributor with **26+ merged upstream PRs** across LLM inference infrastructure.
 
 🔭 **Current Focus**
-- **LLM Inference Infrastructure & Distributed KV Cache**: multi-tenant isolation, dynamic quota control planes, lock-free accounting, and prefix-cache resilience.
-- **Networked Systems**: congestion control for LEO satellite networks, datacenter and collective networking.
+- **LLM Inference Infrastructure & Distributed Systems**
+- **Networked Systems & Datacenter Networking**
 
 ---
 
